@@ -5,3 +5,6 @@ Statuts : réussi uniquement si exécuté ; échec si assertion échoue ; non ex
 - Nouveau workflow et tests HTTP Chromium/WebKit : non exécutés dans GitHub Actions.
 ## Critères permanents
 Navigation réelle HTTP, ressources sans 404, aucune exception JS, trois catégories, huit palettes, création et consultation, XP et suppression, rechargement et migration sans perte, cache service worker et hors ligne, cibles tactiles, boutons séparés et texte non tronqué, carte sans collision CB/ornements, révélation jusqu'au toucher, animations et audio déclenchés, shaders réellement compilés. Captures avant/après sur mêmes données et viewport, traces en cas d'échec. Les tests initiaux ne couvrent qu'une partie de ces critères ; compléter avant validation stable. WebKit Linux ne remplace pas Safari iPhone réel ; qualité sonore et artistique nécessitent validation humaine. Ne pas transformer les anomalies de bêta 32 en attentes validées.
+
+## Audit complémentaire
+48 assertions Node supplémentaires exécutées avec succès (test-audit.cjs). 127 matrices de glyphes, non 127 scénarios métier. 97 ressources uniques du cache présentes. Nouveau test navigateur accomplissement/XP et ciblage de mission : non exécutés. CI précédente verte signalée par Guillaume ; Safari physique non testé.
