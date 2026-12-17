@@ -1,0 +1,6 @@
+# Backlog
+- P0 : installer GitHub Actions, Chromium/WebKit, dev/main, rapports et traces ; auditer bêta 32 sans modifier l'application.
+- P1 : vérifier absence hibou ; supprimer thèmes complets sans supprimer palettes ; icône iPhone carte en flammes ; collision CB/ornements ; espacement carte/actions et boutons ; libellés complets ; révélation persistante jusqu'au toucher.
+- P2 : transitions des animations.
+- Reporté : musique originale, bannière.
+- Tests à compléter : création/validation/suppression, toutes catégories et critères, XP et seuil, migration réelle depuis anciennes versions, import/export, audio audible et shaders GPU, hors ligne, captures comparatives, mobile Safari physique. Aucun élément de cette liste n'est déclaré corrigé par ce kit.

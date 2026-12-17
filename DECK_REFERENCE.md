@@ -100,3 +100,7 @@ Retrait complet du hibou : ancien titre illustré (également utilisé dans les 
 
 ## Bêta 32
 Déploiement iPhone : tous les fichiers applicatifs à la racine, audio compris. Chemins audio et cache corrigés. Aucun changement graphique ou fonctionnel volontaire.
+
+
+## Directives du 17 décembre 2026 — prioritaires sur les décisions incompatibles
+Bêta 32 dernière référence, audit complet en attente. Voir AGENTS.md, DESIGN_SYSTEM.md, BACKLOG.md, CHANGELOG.md et TESTS.md pour le protocole et les corrections. Aucune bêta 33. Infrastructure GitHub Actions Chromium/WebKit, main stable et dev développement ; rapports, captures et traces. Connexion GitHub à examiner. Les archives historiques restent intactes.
