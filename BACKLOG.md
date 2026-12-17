@@ -9,3 +9,5 @@
 - Création : fermeture automatique confirmée dans app.js après appearance20 ; corriger en bêta 33.
 - Cache : 111 entrées dont 97 uniques ; dédoublonnage actif.
 - Verrouillage npm à produire ; ne pas déclarer reproductibilité acquise.
+
+Lot 33 candidat : révélation et espacements modifiés, validation en attente. Logo, thèmes complets, icône iPhone, collisions CB/ornements, fond WebKit et verrouillage npm restent ouverts.

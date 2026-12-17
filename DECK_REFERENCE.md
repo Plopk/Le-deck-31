@@ -107,3 +107,6 @@ Bêta 32 dernière référence, audit complet en attente. Voir AGENTS.md, DESIGN
 
 ## Audit QA bêta 32
 CI initiale corrigée : Ubuntu 24.04, cache dédoublonné, arrêt réel du serveur pour le test hors ligne. Résultat vert signalé par Guillaume. 48 assertions Node supplémentaires réussies. Révélation automatique encore présente dans app.js ; correction prévue en bêta 33.
+
+## Bêta 33 lot 1 — candidat
+Voir CHANGELOG.md et TESTS.md. Aucun changement des règles XP ou matériaux. Validation CI et graphique requise avant livraison stable.

@@ -5,3 +5,6 @@ Bêta 32 inchangée. Ajout des six références et d'un kit CI initial. Aucun nu
 
 ## Audit QA complémentaire
 Ajout de 48 assertions métier, ciblage explicite de la mission et scénario XP navigateur. Aucun changement de production. Nouveau scénario navigateur non exécuté.
+
+## Bêta 33 — lot 1, candidat non validé
+Révélation persistante jusqu'au toucher ou activation clavier ; ajustements de défilement, catégories sur une colonne, carte non comprimée et commandes espacées. Cache beta33 et suit0.svg ajouté. Tests Node réussis ; navigation Chromium locale bloquée par politique administrateur. CI à exécuter. Logo, thèmes, icône et collisions d'ornements non traités.

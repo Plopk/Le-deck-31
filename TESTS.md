@@ -8,3 +8,6 @@ Navigation réelle HTTP, ressources sans 404, aucune exception JS, trois catégo
 
 ## Audit complémentaire
 48 assertions Node supplémentaires exécutées avec succès (test-audit.cjs). 127 matrices de glyphes, non 127 scénarios métier. 97 ressources uniques du cache présentes. Nouveau test navigateur accomplissement/XP et ciblage de mission : non exécutés. CI précédente verte signalée par Guillaume ; Safari physique non testé.
+
+## Bêta 33 lot 1
+npm test réussi (règles, 127 matrices, 48 assertions), syntaxe app.js, sw.js et qa.spec.cjs réussie. Chromium lancé mais navigation HTTP bloquée ERR_BLOCKED_BY_ADMINISTRATOR. Pas de capture après modification ni validation visuelle. Tests CI adaptés à la révélation persistante, non exécutés ici.
